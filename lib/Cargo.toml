@@ -1,0 +1,8 @@
+[package]
+name = "jarvis-wake-train"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+jarvis-dsp = { git = "https://github.com/newfpv/YaJarvis", rev = "39354622904e103f2ba87820be292470f0109ea9" }
