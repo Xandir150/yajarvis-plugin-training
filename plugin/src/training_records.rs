@@ -1187,7 +1187,7 @@ impl Records {
             .map_err(|_| "Поток архива закрыт".to_string())?;
             tx.send((
                 "finetune.py".into(),
-                include_bytes!("../../modules/wake-train/assets/finetune.py").to_vec(),
+                include_bytes!("../../lib/assets/finetune.py").to_vec(),
             ))
             .await
             .map_err(|_| "Поток архива закрыт".to_string())?;
